@@ -2,7 +2,7 @@
   "version": "0.19.124",
   "notes": "升级源已迁移到 GitHub Releases（拔 USB 也能检查更新）",
   "apkUrl": "https://github.com/atguuuia/hermes-updates/releases/download/v0.19.124/hermes-mobile.apk",
-  "sha256": "dc31034c6058385694589a6c8d29a2f1b0c11d6382a4ed80a5ee5f4b9c0da641",
+  "sha256": "b3c6ea92122fb94fbb9cff7592659380480d85482840eb76a94a818302833fdb",
   "size": 145274303,
   "builtAt": "2026-12-16T11:45:47+08:00"
 }
