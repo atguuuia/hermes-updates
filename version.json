@@ -1,6 +1,6 @@
 {
-  "version": "0.19.125",
-  "notes": "检查更新公网化:摆脱 USB/PC 依赖",
+  "version": "0.19.126",
+  "notes": "【临时】公网下载链路 e2e 测试(包实际为 0.19.125)",
   "apkUrl": "https://github.com/atguuuia/hermes-updates/releases/download/v0.19.125/hermes-mobile.apk",
   "sha256": "334e2ecb53c9c8045c2ddc41f0aabee025f9150e6f1898fce89cea2cac62eda7",
   "size": 145274303,
