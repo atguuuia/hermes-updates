@@ -1,6 +1,6 @@
 {
-  "version": "0.19.128",
-  "notes": "【临时】验证下载速度显示",
+  "version": "0.19.127",
+  "notes": "升级体验全面升级：\n1. 升级源迁移到 GitHub 公网，拔掉 USB、出门在外也能检查更新和下载\n2. 下载过程显示实时速度和百分比\n3. 下载报错全部改为中文提示\n4. 新版本提示展示详细更新内容\n5. 精简界面（去掉复制下载地址按钮）",
   "apkUrl": "https://gh-proxy.com/https://github.com/atguuuia/hermes-updates/releases/download/v0.19.127/hermes-mobile.apk",
   "sha256": "11bc13f12d96d44e7c2b2c303639bc9056262f2fbe327fdd3d28fb90ff8ee6b4",
   "size": 145274303,
