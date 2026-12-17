@@ -1,0 +1,8 @@
+{
+  "version": "0.2.1",
+  "notes": "修复：全屏页透明导致按钮与对话内容重叠\n修复：每次启动误弹更新弹窗\n权限/插件/语音通话三个按钮接真\n设置页 5 项全部可用\n新增：导出对话、后台任务、引用文件、网页版信息\n新增：本页下载安装（自更新）",
+  "apkUrl": "https://gh-proxy.com/https://github.com/atguuuia/hermes-updates/releases/download/v0.2.1/hermes-next.apk",
+  "sha256": "09a06c023e3868d3bd2122dcf383fc93d5b623fe0ec22621808b8bf516be149a",
+  "size": 91051,
+  "builtAt": "2026-12-17T14:00:06+08:00"
+}
